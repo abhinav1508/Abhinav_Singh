@@ -32,7 +32,7 @@ export default function Contact() {
       {/* Main Content Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12 min-h-screen">
         {/* Left Pane: Social Proof & Trusted By */}
-        <aside className="lg:col-span-5 bg-surface-container-low p-margin-page flex flex-col border-r border-outline-variant/30 relative">
+        <aside className="lg:col-span-5 bg-surface-container-low p-margin-page flex flex-col border-r border-outline-variant/30 relative overflow-hidden">
           {/* Subtle background decoration */}
           <div className="absolute -left-32 top-32 w-64 h-64 border border-outline-variant rounded-full opacity-20 pointer-events-none"></div>
 
@@ -68,7 +68,7 @@ export default function Contact() {
               <p className="font-label-caps text-label-caps text-on-tertiary-container">
                 CURRENTLY AVAILABLE FOR
               </p>
-              <h3 className="font-display-lg text-[42px] leading-tight">
+              <h3 className="font-display-lg text-[28px] md:text-[42px] leading-tight">
                 Business Consulting & Product Strategy
               </h3>
               <p className="font-body-lg text-on-surface-variant">

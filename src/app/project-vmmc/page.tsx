@@ -18,7 +18,7 @@ export default function VMMCProjectDetail() {
             <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
               FEATURED CASE STUDY / MEDICAL EDUCATION PLATFORM
             </span>
-            <h1 className="text-[48px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
+            <h1 className="text-[30px] sm:text-[30px] sm:text-[44px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
               Modernizing Medical Assessments through a Digital Question Bank Platform
             </h1>
             <p className="text-body-lg text-surface-variant max-w-3xl leading-relaxed opacity-90">
@@ -65,7 +65,7 @@ export default function VMMCProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
             <div className="md:col-span-5">
-              <h2 className="text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
                 Managing examination content through spreadsheets and scattered documents made academic operations difficult to scale.
               </h2>
               <div className="w-16 h-1 bg-primary mt-8"></div>
@@ -96,7 +96,7 @@ export default function VMMCProjectDetail() {
             {/* Overlay Box */}
             <div className="md:absolute md:bottom-0 md:right-0 md:translate-y-12 md:-translate-x-12 bg-on-background text-on-primary p-6 md:p-12 max-w-2xl shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">PLATFORM ARCHITECTURE</span>
-              <h3 className="text-[32px] font-headline-md mb-6 leading-tight">Building a Centralized Medical Examination Ecosystem</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight">Building a Centralized Medical Examination Ecosystem</h3>
               <p className="text-body-md text-surface-variant leading-relaxed">
                 The platform was designed as a unified academic management system where faculty members, administrators, and academic departments collaborate through standardized digital workflows for question creation, review, categorization, and examination preparation.
               </p>
@@ -159,7 +159,7 @@ export default function VMMCProjectDetail() {
             {/* My Contribution */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">MY CONTRIBUTION</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">check_circle</span>
@@ -191,7 +191,7 @@ export default function VMMCProjectDetail() {
             {/* Business Impact */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">BUSINESS IMPACT</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">trending_up</span>
@@ -224,24 +224,24 @@ export default function VMMCProjectDetail() {
       <section className="bg-on-background text-on-primary py-32 border-y border-outline-variant/20">
         <div className="max-w-container-max mx-auto px-margin-page text-center">
           <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-12 block">MEASURABLE OUTCOMES</span>
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">inventory_2</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Question Repository</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Question Repository</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">quiz</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Exam Management</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Exam Management</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">admin_panel_settings</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Role-Based Academic Workflows</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Role-Based Academic Workflows</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">school</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Scalable Education Platform</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Scalable Education Platform</span>
             </div>
           </div>
         </div>
@@ -251,7 +251,7 @@ export default function VMMCProjectDetail() {
       <section className="bg-surface-container-low py-32">
         <div className="max-w-container-max mx-auto px-margin-page text-center max-w-4xl">
           <span className="material-symbols-outlined text-[48px] text-on-tertiary-container mb-8">format_quote</span>
-          <blockquote className="text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
+          <blockquote className="text-[22px] sm:text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
             "Great educational platforms don't just store questions—they empower educators with structured workflows that improve collaboration, consistency, and academic excellence."
           </blockquote>
           <div>
@@ -266,7 +266,7 @@ export default function VMMCProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">UP NEXT</span>
-            <h2 className="text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
+            <h2 className="text-[24px] sm:text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
               Building an AI-Enabled Digital Operations Platform for South East Central Railway
             </h2>
           </div>

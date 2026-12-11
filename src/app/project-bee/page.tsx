@@ -18,7 +18,7 @@ export default function BEEProjectDetail() {
             <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
               FEATURED CASE STUDY / GOVERNMENT DIGITAL TRANSFORMATION
             </span>
-            <h1 className="text-[48px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
+            <h1 className="text-[30px] sm:text-[30px] sm:text-[44px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
               Driving Energy Efficiency Compliance through a Unified Digital Platform
             </h1>
             <p className="text-body-lg text-surface-variant max-w-3xl leading-relaxed opacity-90">
@@ -65,7 +65,7 @@ export default function BEEProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
             <div className="md:col-span-5">
-              <h2 className="text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
                 Managing energy efficiency programs across multiple stakeholders required a connected digital ecosystem.
               </h2>
               <div className="w-16 h-1 bg-primary mt-8"></div>
@@ -96,7 +96,7 @@ export default function BEEProjectDetail() {
             {/* Overlay Box */}
             <div className="md:absolute md:bottom-0 md:right-0 md:translate-y-12 md:-translate-x-12 bg-on-background text-on-primary p-6 md:p-12 max-w-2xl shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">PLATFORM ARCHITECTURE</span>
-              <h3 className="text-[32px] font-headline-md mb-6 leading-tight">Building a Connected Energy Compliance Ecosystem</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight">Building a Connected Energy Compliance Ecosystem</h3>
               <p className="text-body-md text-surface-variant leading-relaxed">
                 The solution was designed as an integrated digital ecosystem connecting government administrators, State Designated Agencies, vigilance officers, and citizens through dedicated web and mobile applications, improving transparency, compliance monitoring, and public accessibility.
               </p>
@@ -156,7 +156,7 @@ export default function BEEProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="text-center mb-16">
             <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">ECOSYSTEM</span>
-            <h2 className="text-[40px] md:text-[56px] font-headline-md leading-tight">Digital Energy Compliance Platform</h2>
+            <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md leading-tight">Digital Energy Compliance Platform</h2>
             <p className="text-[20px] text-on-surface-variant max-w-3xl mx-auto mt-6">
               A deeply integrated workflow connecting central administration down to public end-users.
             </p>
@@ -230,7 +230,7 @@ export default function BEEProjectDetail() {
             {/* My Contribution */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">MY CONTRIBUTION</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">check_circle</span>
@@ -262,7 +262,7 @@ export default function BEEProjectDetail() {
             {/* Business Impact */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">BUSINESS IMPACT</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">trending_up</span>
@@ -295,24 +295,24 @@ export default function BEEProjectDetail() {
       <section className="bg-on-background text-on-primary py-32 border-y border-outline-variant/20">
         <div className="max-w-container-max mx-auto px-margin-page text-center">
           <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-12 block">MEASURABLE OUTCOMES</span>
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">public</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Unified Government Ecosystem</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Unified Government Ecosystem</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">verified_user</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Citizen Product Verification</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Citizen Product Verification</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">app_shortcut</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Mobile Field Inspections</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Mobile Field Inspections</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">rule</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Compliance Monitoring</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Compliance Monitoring</span>
             </div>
           </div>
         </div>
@@ -322,7 +322,7 @@ export default function BEEProjectDetail() {
       <section className="bg-surface-container-low py-32">
         <div className="max-w-container-max mx-auto px-margin-page text-center max-w-4xl">
           <span className="material-symbols-outlined text-[48px] text-on-tertiary-container mb-8">format_quote</span>
-          <blockquote className="text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
+          <blockquote className="text-[22px] sm:text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
             "Digital public platforms create the greatest impact when they seamlessly connect government agencies, field teams, and citizens through transparent, accessible, and data-driven services."
           </blockquote>
           <div>
@@ -337,7 +337,7 @@ export default function BEEProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">UP NEXT</span>
-            <h2 className="text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
+            <h2 className="text-[24px] sm:text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
               Modernizing Medical Assessments through a Digital Question Bank Platform
             </h2>
           </div>

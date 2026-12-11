@@ -36,9 +36,9 @@ export default function RootLayout({
           rel="stylesheet"
         />
       </head>
-      <body className="font-body-md bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+      <body className="font-body-md bg-surface text-on-surface antialiased min-h-screen flex flex-col overflow-x-hidden">
         <Header />
-        <main className="flex-grow pt-32">
+        <main className="flex-grow pt-24 md:pt-32 overflow-x-hidden">
           {children}
         </main>
         <Footer />

@@ -18,7 +18,7 @@ export default function ProcurementProjectDetail() {
             <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
               FEATURED CASE STUDY / ENTERPRISE PRODUCT
             </span>
-            <h1 className="text-[48px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
+            <h1 className="text-[30px] sm:text-[30px] sm:text-[44px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
               Modernizing Enterprise Procurement through Intelligent Inventory Management
             </h1>
             <p className="text-body-lg text-surface-variant max-w-3xl leading-relaxed opacity-90 mb-10">
@@ -74,7 +74,7 @@ export default function ProcurementProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
             <div className="md:col-span-5">
-              <h2 className="text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
                 Disconnected procurement workflows and manual inventory tracking created operational inefficiencies across the supply chain.
               </h2>
               <div className="w-16 h-1 bg-primary mt-8"></div>
@@ -105,7 +105,7 @@ export default function ProcurementProjectDetail() {
             {/* Overlay Box */}
             <div className="md:absolute md:bottom-0 md:right-0 md:translate-y-12 md:-translate-x-12 bg-on-background text-on-primary p-6 md:p-12 max-w-2xl shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">PLATFORM ARCHITECTURE</span>
-              <h3 className="text-[32px] font-headline-md mb-6 leading-tight">Designing an End-to-End Procurement Ecosystem</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight">Designing an End-to-End Procurement Ecosystem</h3>
               <p className="text-body-md text-surface-variant leading-relaxed">
                 Instead of treating procurement and inventory as isolated functions, the platform was designed as a connected operational ecosystem where every procurement activity—from purchase requests and vendor responses to inventory updates, material issuance, and stock reconciliation—is managed through a unified workflow with complete operational visibility.
               </p>
@@ -168,7 +168,7 @@ export default function ProcurementProjectDetail() {
             {/* My Contribution */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">MY CONTRIBUTION</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">check_circle</span>
@@ -200,7 +200,7 @@ export default function ProcurementProjectDetail() {
             {/* Business Impact */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">BUSINESS IMPACT</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">trending_up</span>
@@ -233,24 +233,24 @@ export default function ProcurementProjectDetail() {
       <section className="bg-on-background text-on-primary py-32 border-y border-outline-variant/20">
         <div className="max-w-container-max mx-auto px-margin-page text-center">
           <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-12 block">MEASURABLE OUTCOMES</span>
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">account_tree</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Procurement Workflow</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Procurement Workflow</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">visibility</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Real-Time Inventory Visibility</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Real-Time Inventory Visibility</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">precision_manufacturing</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Automated Material Tracking</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Automated Material Tracking</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">handshake</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Improved Vendor Coordination</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Improved Vendor Coordination</span>
             </div>
           </div>
         </div>
@@ -260,7 +260,7 @@ export default function ProcurementProjectDetail() {
       <section className="bg-surface-container-low py-32">
         <div className="max-w-container-max mx-auto px-margin-page text-center max-w-4xl">
           <span className="material-symbols-outlined text-[48px] text-on-tertiary-container mb-8">format_quote</span>
-          <blockquote className="text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
+          <blockquote className="text-[22px] sm:text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
             "Procurement is more than purchasing materials—it's about creating a connected ecosystem where inventory, vendors, warehouses, and project teams operate with complete visibility and confidence."
           </blockquote>
           <div>
@@ -275,7 +275,7 @@ export default function ProcurementProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">UP NEXT</span>
-            <h2 className="text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
+            <h2 className="text-[24px] sm:text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
               Building a Smarter Workforce through Intelligent HR Management
             </h2>
           </div>

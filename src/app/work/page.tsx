@@ -28,7 +28,7 @@ export default function Projects() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-outline-variant/30 gap-y-16 md:gap-y-0">
             <div className="md:px-12 first:pl-0 flex flex-col justify-between h-full">
-              <p className="text-[32px] font-headline-md leading-tight mb-8">
+              <p className="text-[24px] md:text-[32px] font-headline-md leading-tight mb-8">
                 Government<br />Digital Transformation
               </p>
               <div>
@@ -39,7 +39,7 @@ export default function Projects() {
               </div>
             </div>
             <div className="md:px-12 flex flex-col justify-between h-full">
-              <p className="text-[32px] font-headline-md leading-tight mb-8 mt-12 md:mt-0">
+              <p className="text-[24px] md:text-[32px] font-headline-md leading-tight mb-8 mt-12 md:mt-0">
                 Enterprise<br />Products
               </p>
               <div>
@@ -50,7 +50,7 @@ export default function Projects() {
               </div>
             </div>
             <div className="md:px-12 last:pr-0 flex flex-col justify-between h-full">
-              <p className="text-[32px] font-headline-md leading-tight mb-8 mt-12 md:mt-0">
+              <p className="text-[24px] md:text-[32px] font-headline-md leading-tight mb-8 mt-12 md:mt-0">
                 AI &amp;<br />Intelligent Systems
               </p>
               <div>
@@ -68,7 +68,7 @@ export default function Projects() {
       <section className="px-margin-page mb-section-gap">
         <div className="max-w-container-max mx-auto">
           <div className="grid grid-cols-1 md:grid-cols-12 items-stretch">
-            <div className="col-span-8 relative group overflow-hidden h-full min-h-[500px] md:min-h-[700px]">
+            <div className="col-span-12 md:col-span-8 relative group overflow-hidden h-full min-h-[280px] sm:min-h-[400px] md:min-h-[700px]">
               <div
                 className="w-full h-full bg-cover bg-center transition-transform duration-1000 ease-out group-hover:scale-110"
                 style={{
@@ -77,13 +77,13 @@ export default function Projects() {
                 }}
               ></div>
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent"></div>
-              <div className="absolute bottom-0 left-0 p-16 text-on-primary max-w-2xl">
-                <p className="text-label-caps font-label-caps text-tertiary-fixed-dim mb-6 tracking-widest">
+              <div className="absolute bottom-0 left-0 p-6 md:p-16 text-on-primary max-w-2xl">
+                <p className="text-label-caps font-label-caps text-tertiary-fixed-dim mb-4 md:mb-6 tracking-widest">
                   SECR ENTERPRISE PLATFORM • 5 INTEGRATED PORTALS
                 </p>
               </div>
             </div>
-            <div className="col-span-4 flex flex-col justify-center">
+            <div className="col-span-12 md:col-span-4 flex flex-col justify-center">
               <div className="p-6 md:p-16 border border-outline-variant bg-surface-container-lowest h-full flex flex-col justify-center relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-32 h-32 bg-on-tertiary-container/5 rounded-full -mr-16 -mt-16"></div>
                 <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-6">FLAGSHIP PROJECT</span>
@@ -127,6 +127,39 @@ export default function Projects() {
           </div>
           <div className="space-y-32">
             {[
+              {
+                id: 8,
+                imageLeft: false,
+                href: "/project-coach-guidance",
+                label: "Indian Railways · SECR · Product Thinking",
+                title: "Coach Guidance & Train Display System",
+                description: "Designed a centralized 65-inch passenger information and 92-metre 4-coach zone mapping concept for SECR, solving boarding confusion while eliminating heavy per-coach display hardware and maintenance costs.",
+                tags: ["Product Thinking", "Cost Optimization", "Railways", "SECR"],
+                linkText: "View Case Study →",
+                imgSrc: "/coach-guidance-hero.jpg"
+              },
+              {
+                id: 9,
+                imageLeft: true,
+                href: "/project-samarth",
+                label: "Indian Railways · SECR · Artificial Intelligence",
+                title: "SAMARTH – AI-Powered Railway Knowledge Assistant",
+                description: "Designed a conversational AI knowledge platform for S&T engineers and field technicians, delivering citation-backed guidance across Signal, Telecom, and Kavach in English, Hindi, and Hinglish.",
+                tags: ["Conversational AI", "Knowledge Management", "SECR", "Voice"],
+                linkText: "View Case Study →",
+                imgSrc: "/samarth-hero.jpg"
+              },
+              {
+                id: 10,
+                imageLeft: false,
+                href: "/project-prahari",
+                label: "Indian Railways · SECR S&T · Enterprise Platform",
+                title: "PRAHARI – Integrated Cable Asset Management System",
+                description: "Connected Cable Route Plans, Meggering & OTDR testing, CPMS/TrackSafe, Patrolling Management, and Daily Position into a unified Cable Span-centric web and Android platform.",
+                tags: ["GIS", "Asset Management", "System Integration", "SECR"],
+                linkText: "View Case Study →",
+                imgSrc: "/prahari-hero.jpg"
+              },
               {
                 id: 2,
                 imageLeft: true,
@@ -197,7 +230,7 @@ export default function Projects() {
               <div key={project.id} className="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16 items-center">
                 {project.imageLeft ? (
                   <>
-                    <Link href={project.href || "/project-detail"} className="col-span-7 group cursor-pointer block">
+                    <Link href={project.href || "/project-detail"} className="col-span-12 md:col-span-7 group cursor-pointer block">
                       <div className="aspect-[16/10] overflow-hidden relative border border-outline-variant/20">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
                         <img
@@ -212,11 +245,11 @@ export default function Projects() {
                         </div>
                       </div>
                     </Link>
-                    <div className="col-span-5">
+                    <div className="col-span-12 md:col-span-5">
                       <p className="text-label-caps font-label-caps text-on-tertiary-container mb-6 tracking-widest uppercase">
                         {project.label}
                       </p>
-                      <h3 className="text-[32px] md:text-[40px] font-headline-md mb-6 leading-tight">
+                      <h3 className="text-[26px] md:text-[40px] font-headline-md mb-6 leading-tight">
                         {project.title}
                       </h3>
                       <p className="text-body-lg text-on-surface-variant mb-10 max-w-md">
@@ -241,11 +274,11 @@ export default function Projects() {
                   </>
                 ) : (
                   <>
-                    <div className="col-span-5 order-2 md:order-1">
+                    <div className="col-span-12 md:col-span-5 order-2 md:order-1">
                       <p className="text-label-caps font-label-caps text-on-tertiary-container mb-6 tracking-widest uppercase">
                         {project.label}
                       </p>
-                      <h3 className="text-[32px] md:text-[40px] font-headline-md mb-6 leading-tight">
+                      <h3 className="text-[26px] md:text-[40px] font-headline-md mb-6 leading-tight">
                         {project.title}
                       </h3>
                       <p className="text-body-lg text-on-surface-variant mb-10 max-w-md">
@@ -269,7 +302,7 @@ export default function Projects() {
                     </div>
                     <Link
                       href={project.href || "/project-detail"}
-                      className="col-span-7 group cursor-pointer order-1 md:order-2 block"
+                      className="col-span-12 md:col-span-7 group cursor-pointer order-1 md:order-2 block"
                     >
                       <div className="aspect-[16/10] overflow-hidden relative border border-outline-variant/20">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -301,7 +334,7 @@ export default function Projects() {
               <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
                 Beyond Traditional Product Development
               </span>
-              <h2 className="text-[32px] md:text-[42px] font-headline-md mb-12 leading-[1.3] max-w-4xl text-on-surface-variant">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[42px] font-headline-md mb-12 leading-[1.3] max-w-4xl text-on-surface-variant">
                 Alongside enterprise products, I actively leverage AI to accelerate product discovery, requirement analysis, rapid prototyping, interface design, workflow automation, and solution validation.
               </h2>
               <div className="flex flex-wrap justify-center gap-4 pt-4">

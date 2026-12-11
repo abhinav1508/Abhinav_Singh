@@ -3,6 +3,36 @@ import Link from "next/link";
 export default function CaseStudies() {
   const gridProjects = [
     {
+      id: 8,
+      href: "/project-coach-guidance",
+      label: "INDIAN RAILWAYS · SECR · PRODUCT THINKING",
+      heading: "Coach Guidance & Train Display System",
+      description: "Reimagined passenger boarding guidance through a centralized 65-inch concourse display and 92-metre 4-coach platform zone mapping—eliminating dependency on dozens of individual per-coach LED displays to optimize infrastructure and maintenance costs.",
+      tags: ["Product Thinking", "Cost Optimization", "SECR", "Civic UX"],
+      imageLeft: false,
+      imgSrc: "/coach-guidance-hero.jpg"
+    },
+    {
+      id: 9,
+      href: "/project-samarth",
+      label: "INDIAN RAILWAYS · SECR · ARTIFICIAL INTELLIGENCE",
+      heading: "SAMARTH – AI-Powered Railway Knowledge Assistant",
+      description: "Designed a conversational AI mentor for Indian Railways' Signal & Telecom department—delivering document-grounded answers, clause citations, and safety alerts in English, Hindi, and Hinglish across Signal, Telecom, and Kavach manuals.",
+      tags: ["Conversational AI", "Knowledge Management", "SECR", "Multilingual"],
+      imageLeft: true,
+      imgSrc: "/samarth-hero.jpg"
+    },
+    {
+      id: 10,
+      href: "/project-prahari",
+      label: "INDIAN RAILWAYS · SECR S&T · ENTERPRISE PLATFORM",
+      heading: "PRAHARI – Integrated Cable Asset Management System",
+      description: "Unified five fragmented cable operations modules—Cable Route Plan, Meggering & OTDR, CPMS/TrackSafe, Patrolling, and Daily Position—into a centralized Cable Span-based web and Android ecosystem.",
+      tags: ["GIS", "Asset Management", "System Integration", "SECR"],
+      imageLeft: false,
+      imgSrc: "/prahari-hero.jpg"
+    },
+    {
       id: 2,
       href: "/project-samar",
       label: "GOVERNMENT PLATFORM",
@@ -111,10 +141,10 @@ export default function CaseStudies() {
           >
           </div>
           {/* Content Overlay */}
-          <div className="relative z-10 p-8 md:p-16 w-full md:max-w-3xl">
-            <div className="bg-surface p-8 md:p-6 md:p-12 shadow-2xl">
+          <div className="relative z-10 p-4 sm:p-8 md:p-16 w-full md:max-w-3xl">
+            <div className="bg-surface p-6 md:p-12 shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container mb-4 block tracking-[0.2em]">FEATURED CASE STUDY / GOVERNMENT DIGITAL TRANSFORMATION</span>
-              <h2 className="text-[32px] md:text-[40px] font-headline-md mb-6 leading-tight">
+              <h2 className="text-[24px] md:text-[40px] font-headline-md mb-6 leading-tight">
                 Building an AI-Enabled Digital Operations Platform for South East Central Railway
               </h2>
               <p className="text-body-md text-on-surface-variant mb-8 leading-relaxed">
@@ -158,7 +188,7 @@ export default function CaseStudies() {
                   />
                 </div>
               </div>
-              <div className={`md:col-span-7 p-8 md:p-6 md:p-12 flex flex-col justify-center ${!project.imageLeft ? 'md:order-1' : ''}`}>
+              <div className={`md:col-span-7 p-6 md:p-12 flex flex-col justify-center ${!project.imageLeft ? 'md:order-1' : ''}`}>
                 <span className="text-label-caps font-label-caps text-on-surface-variant mb-4 tracking-[0.2em]">{project.label}</span>
                 <h3 className="text-headline-md font-headline-md mb-4">{project.heading}</h3>
                 <p className="text-body-md text-on-surface-variant mb-6 max-w-xl">
@@ -184,7 +214,7 @@ export default function CaseStudies() {
       {/* Pre-Footer CTA Specific to Case Studies */}
       <section className="bg-surface-container-low py-24 mb-section-gap">
         <div className="max-w-container-max mx-auto px-margin-page text-center flex flex-col items-center">
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-8 leading-tight max-w-3xl">
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-8 leading-tight max-w-3xl">
             Ready to explore the complete story behind these products?
           </h2>
           <p className="text-body-lg text-on-surface-variant max-w-2xl mb-12 leading-relaxed">

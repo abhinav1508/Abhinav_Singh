@@ -18,7 +18,7 @@ export default function SamarProjectDetail() {
             <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
               FEATURED CASE STUDY / GOVERNMENT DIGITAL TRANSFORMATION
             </span>
-            <h1 className="text-[48px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
+            <h1 className="text-[30px] sm:text-[30px] sm:text-[44px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
               Digitizing Vendor Certification through the SAMAR Platform
             </h1>
             <p className="text-body-lg text-surface-variant max-w-3xl leading-relaxed opacity-90 mb-10">
@@ -86,7 +86,7 @@ export default function SamarProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
             <div className="md:col-span-5">
-              <h2 className="text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
                 Managing defence vendor certification through fragmented manual processes created unnecessary delays and operational complexity.
               </h2>
               <div className="w-16 h-1 bg-primary mt-8"></div>
@@ -117,7 +117,7 @@ export default function SamarProjectDetail() {
             {/* Overlay Box */}
             <div className="md:absolute md:bottom-0 md:right-0 md:translate-y-12 md:-translate-x-12 bg-on-background text-on-primary p-6 md:p-12 max-w-2xl shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">PLATFORM ARCHITECTURE</span>
-              <h3 className="text-[32px] font-headline-md mb-6 leading-tight">Building a Unified Vendor Certification Ecosystem</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight">Building a Unified Vendor Certification Ecosystem</h3>
               <p className="text-body-md text-surface-variant leading-relaxed">
                 Instead of digitizing isolated workflows, the platform was designed as a centralized certification ecosystem where vendors, assessors, administrators, and certification authorities collaborate through standardized digital workflows. Every stage of the certification lifecycle is connected within a single platform, ensuring consistency, transparency, and faster decision-making.
               </p>
@@ -177,7 +177,7 @@ export default function SamarProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="text-center mb-16">
             <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">WORKFLOW</span>
-            <h2 className="text-[40px] md:text-[56px] font-headline-md leading-tight">Vendor Certification Lifecycle</h2>
+            <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md leading-tight">Vendor Certification Lifecycle</h2>
             <p className="text-[20px] text-on-surface-variant max-w-3xl mx-auto mt-6">
               A structured and transparent process connecting vendors, reviewers, and authorities.
             </p>
@@ -263,7 +263,7 @@ export default function SamarProjectDetail() {
             {/* My Contribution */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">MY CONTRIBUTION</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">My Contribution</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">check_circle</span>
@@ -295,7 +295,7 @@ export default function SamarProjectDetail() {
             {/* Business Impact */}
             <div>
               <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">BUSINESS IMPACT</span>
-              <h3 className="text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-8 leading-tight">Business Impact</h3>
               <ul className="space-y-4 text-[18px] text-on-surface-variant leading-relaxed">
                 <li className="flex gap-4">
                   <span className="material-symbols-outlined text-primary shrink-0 mt-1">trending_up</span>
@@ -328,24 +328,24 @@ export default function SamarProjectDetail() {
       <section className="bg-on-background text-on-primary py-32 border-y border-outline-variant/20">
         <div className="max-w-container-max mx-auto px-margin-page text-center">
           <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-12 block">MEASURABLE OUTCOMES</span>
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Transformation Outcomes</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">important_devices</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Vendor Onboarding</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Digital Vendor Onboarding</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">account_tree</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Certification Workflow</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Centralized Certification Workflow</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">admin_panel_settings</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Role-Based Assessment Process</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Role-Based Assessment Process</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">trending_up</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Scalable National Platform</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Scalable National Platform</span>
             </div>
           </div>
         </div>
@@ -355,7 +355,7 @@ export default function SamarProjectDetail() {
       <section className="bg-surface-container-low py-32">
         <div className="max-w-container-max mx-auto px-margin-page text-center max-w-4xl">
           <span className="material-symbols-outlined text-[48px] text-on-tertiary-container mb-8">format_quote</span>
-          <blockquote className="text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
+          <blockquote className="text-[22px] sm:text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
             "Successful digital transformation is not about moving paper forms online—it's about redesigning complex operational workflows into intuitive, scalable systems that improve transparency, collaboration, and decision-making."
           </blockquote>
           <div>
@@ -370,7 +370,7 @@ export default function SamarProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">UP NEXT</span>
-            <h2 className="text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
+            <h2 className="text-[24px] sm:text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
               Modernizing Enterprise Procurement through Intelligent Inventory Management
             </h2>
           </div>

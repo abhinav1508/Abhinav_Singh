@@ -10,7 +10,7 @@ export default function AboutPage() {
           <div className="md:col-span-7">
             <div className="h-[4px] w-16 bg-red-600 mb-8"></div>
             <span className="font-label-caps text-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">ABOUT</span>
-            <h1 className="font-headline-md text-[48px] md:text-[64px] leading-[1.1] text-on-surface">
+            <h1 className="font-headline-md text-[30px] sm:text-[44px] md:text-[64px] leading-[1.1] text-on-surface">
               Designing Products.<br/>
               Solving Business Problems.<br/>
               Driving Digital Transformation.
@@ -44,7 +44,7 @@ export default function AboutPage() {
           </div>
           <div className="md:col-span-6 md:col-start-7 mt-16 md:mt-0">
             <span className="font-label-caps text-label-caps text-on-surface-variant mb-6 block tracking-[0.2em]">MY JOURNEY</span>
-            <h2 className="text-[40px] md:text-[56px] font-headline-md mb-10 leading-tight">Building products with business at the center.</h2>
+            <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-10 leading-tight">Building products with business at the center.</h2>
             <div className="space-y-6 text-on-surface-variant text-[18px] md:text-[20px] leading-relaxed opacity-90">
               <p>
                 My career has been shaped by one simple belief—technology creates value only when it solves real business problems.
@@ -70,7 +70,7 @@ export default function AboutPage() {
       <section className="px-margin-page-mobile md:px-margin-page py-32 overflow-hidden bg-surface">
         <div className="max-w-container-max mx-auto">
           <div className="flex justify-between items-center mb-20">
-            <h2 className="text-[40px] md:text-[56px] font-headline-md leading-tight shrink-0">Career Epochs</h2>
+            <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md leading-tight">Career Epochs</h2>
             <div className="hidden md:block flex-grow h-[1px] bg-outline-variant/50 mx-12"></div>
           </div>
           
@@ -105,7 +105,7 @@ export default function AboutPage() {
             <div className="p-6 md:p-12 bg-on-background text-surface flex flex-col justify-between group">
               <div>
                 <span className="font-label-caps text-label-caps text-red-500 mb-6 block tracking-[0.2em]">2026 – PRESENT</span>
-                <h3 className="text-[32px] font-headline-md mb-6 leading-tight text-white">Business Consulting</h3>
+                <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight text-white">Business Consulting</h3>
                 <p className="text-surface-variant mb-12 text-[18px] leading-relaxed opacity-80">Leading digital transformation initiatives for Indian Railways while designing enterprise platforms that improve operational efficiency, workforce management, procurement, and telecom operations.</p>
               </div>
               <div className="flex flex-wrap gap-3 mt-auto">
@@ -122,7 +122,7 @@ export default function AboutPage() {
         <div className="relative z-10 px-margin-page-mobile md:px-margin-page text-center">
           <div className="max-w-5xl mx-auto">
             <span className="material-symbols-outlined text-red-500 text-[64px] mb-12 block">format_quote</span>
-            <h2 className="font-headline-md text-[40px] md:text-[56px] text-white mb-16 leading-[1.3]">
+            <h2 className="font-headline-md text-[24px] sm:text-[36px] md:text-[56px] text-white mb-16 leading-[1.3]">
               "Every successful product begins with understanding people, not technology. My role is to transform business complexity into intuitive digital experiences that create measurable impact."
             </h2>
             <div className="inline-block border-t border-white/20 pt-8 mt-4">
@@ -138,7 +138,7 @@ export default function AboutPage() {
           <div className="md:col-span-5">
             <div className="sticky top-32">
               <span className="font-label-caps text-label-caps text-on-surface-variant mb-6 block tracking-[0.2em]">EXPERIENCE / LEADERSHIP</span>
-              <h2 className="font-headline-md text-[48px] leading-tight mb-8">Professional<br/>Experience</h2>
+              <h2 className="font-headline-md text-[32px] md:text-[48px] leading-tight mb-8">Professional<br/>Experience</h2>
               <p className="text-[18px] text-on-surface-variant opacity-80">Working across government organizations, enterprise platforms, AI products, and digital transformation initiatives has allowed me to develop a multidisciplinary approach to product strategy and business consulting.</p>
             </div>
           </div>
@@ -149,7 +149,7 @@ export default function AboutPage() {
                 <span className="font-label-caps text-[12px] font-bold text-red-600 tracking-[0.2em] uppercase mt-2 block">CURRENT</span>
               </div>
               <div className="md:col-span-3">
-                <h4 className="font-headline-sm text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Business Consultant</h4>
+                <h4 className="font-headline-sm text-[24px] md:text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Business Consultant</h4>
                 <p className="font-label-caps text-[12px] text-on-surface-variant mb-6 tracking-[0.2em] uppercase opacity-70">CHHATTISGARH IT SOLUTIONS</p>
                 <p className="text-on-surface-variant text-[18px] leading-relaxed opacity-90">Leading business consulting and digital transformation initiatives for South East Central Railway (SECR), defining workflows, product requirements, and enterprise solutions that improve operational efficiency.</p>
               </div>
@@ -161,7 +161,7 @@ export default function AboutPage() {
                 <span className="font-label-caps text-[12px] font-bold text-on-surface-variant tracking-[0.2em] uppercase mt-2 block">2025 — 2026</span>
               </div>
               <div className="md:col-span-3">
-                <h4 className="font-headline-sm text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Business Analyst</h4>
+                <h4 className="font-headline-sm text-[24px] md:text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Business Analyst</h4>
                 <p className="font-label-caps text-[12px] text-on-surface-variant mb-6 tracking-[0.2em] uppercase opacity-70">WEBORITY TECHNOLOGIES</p>
                 <p className="text-on-surface-variant text-[18px] leading-relaxed opacity-90">Delivered business analysis for government portals, healthcare systems, enterprise SaaS platforms, and certification ecosystems including QCI SAMAR, BEE, and VMMC Safdarjung.</p>
               </div>
@@ -173,7 +173,7 @@ export default function AboutPage() {
                 <span className="font-label-caps text-[12px] font-bold text-on-surface-variant tracking-[0.2em] uppercase mt-2 block">2024 — 2025</span>
               </div>
               <div className="md:col-span-3">
-                <h4 className="font-headline-sm text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Associate Moderator</h4>
+                <h4 className="font-headline-sm text-[24px] md:text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Associate Moderator</h4>
                 <p className="font-label-caps text-[12px] text-on-surface-variant mb-6 tracking-[0.2em] uppercase opacity-70">TECH MAHINDRA (GOOGLE PROJECT)</p>
                 <p className="text-on-surface-variant text-[18px] leading-relaxed opacity-90">Supported Google's AI ecosystem through content quality validation and policy moderation while developing analytical thinking and operational excellence at scale.</p>
               </div>
@@ -185,7 +185,7 @@ export default function AboutPage() {
                 <span className="font-label-caps text-[12px] font-bold text-on-surface-variant tracking-[0.2em] uppercase mt-2 block">2023 — 2024</span>
               </div>
               <div className="md:col-span-3">
-                <h4 className="font-headline-sm text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Product Research Intern</h4>
+                <h4 className="font-headline-sm text-[24px] md:text-[32px] mb-3 group-hover:text-red-600 transition-colors leading-tight">Product Research Intern</h4>
                 <p className="font-label-caps text-[12px] text-on-surface-variant mb-6 tracking-[0.2em] uppercase opacity-70">DECISION POINT ANALYTICS</p>
                 <p className="text-on-surface-variant text-[18px] leading-relaxed opacity-90">Contributed to Beagle GPT through product research, technical writing, documentation, and quality assurance while supporting enterprise AI product development.</p>
               </div>
@@ -197,7 +197,7 @@ export default function AboutPage() {
       {/* Final CTA */}
       <section className="px-margin-page-mobile md:px-margin-page py-32 bg-surface-container-low border-t border-outline-variant/30">
         <div className="max-w-4xl mx-auto text-center">
-          <h3 className="font-headline-md text-[40px] md:text-[56px] leading-tight mb-8 text-on-surface">Let's build products that solve real business problems.</h3>
+          <h3 className="font-headline-md text-[28px] md:text-[56px] leading-tight mb-8 text-on-surface">Let's build products that solve real business problems.</h3>
           <p className="text-[18px] md:text-[20px] text-on-surface-variant max-w-3xl mx-auto mb-12">Whether you're modernizing enterprise operations, building digital platforms, or transforming complex workflows, I'm always interested in collaborating on products that create measurable impact.</p>
           <div className="flex flex-col md:flex-row justify-center gap-6">
             <Link href="/contact" className="bg-on-background text-surface px-10 py-5 font-label-caps text-[14px] tracking-[0.2em] hover:bg-red-600 transition-colors duration-300">LET'S CONNECT</Link>

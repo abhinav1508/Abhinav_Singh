@@ -18,7 +18,7 @@ export default function ProjectDetail() {
             <span className="text-label-caps font-label-caps text-on-tertiary-container mb-6 block tracking-[0.2em]">
               FEATURED CASE STUDY / GOVERNMENT DIGITAL TRANSFORMATION
             </span>
-            <h1 className="text-[48px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
+            <h1 className="text-[30px] sm:text-[30px] sm:text-[44px] md:text-[72px] font-headline-md leading-[1.05] mb-8">
               Building an AI-Enabled Digital Operations Platform for South East Central Railway
             </h1>
             <p className="text-body-lg text-surface-variant max-w-3xl leading-relaxed opacity-90 mb-10">
@@ -74,7 +74,7 @@ export default function ProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-16">
             <div className="md:col-span-5">
-              <h2 className="text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
+              <h2 className="text-[24px] sm:text-[32px] md:text-[40px] font-headline-md leading-tight text-on-surface">
                 Disconnected manual workflows were slowing critical telecom operations.
               </h2>
               <div className="w-16 h-1 bg-primary mt-8"></div>
@@ -105,7 +105,7 @@ export default function ProjectDetail() {
             {/* Overlay Box */}
             <div className="md:absolute md:bottom-0 md:right-0 md:translate-y-12 md:-translate-x-12 bg-on-background text-on-primary p-6 md:p-12 max-w-2xl shadow-2xl">
               <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-4 block">PLATFORM ARCHITECTURE</span>
-              <h3 className="text-[32px] font-headline-md mb-6 leading-tight">Designing a Unified Telecom Operations Ecosystem</h3>
+              <h3 className="text-[24px] md:text-[32px] font-headline-md mb-6 leading-tight">Designing a Unified Telecom Operations Ecosystem</h3>
               <p className="text-body-md text-surface-variant leading-relaxed">
                 Instead of building isolated applications, the platform was designed as a connected ecosystem where every operational module contributes to a centralized source of truth. Data collected from field engineers, inspections, GPS tracking, and telecom assets flows into one unified platform, enabling operational transparency and smarter decision-making.
               </p>
@@ -190,24 +190,24 @@ export default function ProjectDetail() {
       <section className="bg-on-background text-on-primary py-32 border-y border-outline-variant/20">
         <div className="max-w-container-max mx-auto px-margin-page text-center">
           <span className="text-label-caps font-label-caps text-on-tertiary-container tracking-[0.2em] mb-12 block">MEASURABLE OUTCOMES</span>
-          <h2 className="text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Operational Impact</h2>
+          <h2 className="text-[28px] sm:text-[40px] md:text-[56px] font-headline-md mb-20 leading-tight">Operational Impact</h2>
           
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">autorenew</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Paper-Based to Digital</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Paper-Based to Digital</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">share_location</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">GPS Enabled Mapping</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">GPS Enabled Mapping</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">hub</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Unified Operational Data</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">Unified Operational Data</span>
             </div>
             <div className="flex flex-col items-center gap-6">
               <span className="material-symbols-outlined text-[48px] md:text-[56px] text-red-500">psychology</span>
-              <span className="text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">AI Decision Support</span>
+              <span className="text-[18px] sm:text-[20px] md:text-[24px] font-headline-md leading-tight text-surface">AI Decision Support</span>
             </div>
           </div>
         </div>
@@ -217,7 +217,7 @@ export default function ProjectDetail() {
       <section className="bg-surface-container-low py-32">
         <div className="max-w-container-max mx-auto px-margin-page text-center max-w-4xl">
           <span className="material-symbols-outlined text-[48px] text-on-tertiary-container mb-8">format_quote</span>
-          <blockquote className="text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
+          <blockquote className="text-[22px] sm:text-[32px] md:text-[40px] font-headline-md leading-[1.3] mb-12 italic text-on-surface">
             "Digital transformation isn't just about replacing paper with software—it's about creating a connected operational ecosystem where information flows seamlessly, enabling faster decisions and better outcomes."
           </blockquote>
           <div>
@@ -232,7 +232,7 @@ export default function ProjectDetail() {
         <div className="max-w-container-max mx-auto px-margin-page flex flex-col md:flex-row justify-between items-center gap-8">
           <div>
             <span className="text-label-caps font-label-caps text-on-surface-variant tracking-[0.2em] mb-4 block">UP NEXT</span>
-            <h2 className="text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
+            <h2 className="text-[24px] sm:text-[32px] md:text-[48px] font-headline-md leading-tight max-w-2xl">
               Digitizing Vendor Certification through the SAMAR Platform
             </h2>
           </div>

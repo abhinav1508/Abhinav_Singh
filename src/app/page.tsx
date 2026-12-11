@@ -365,7 +365,7 @@ export default function Home() {
                   </div>
                   <div className="flex justify-between items-start mb-8">
                     <div>
-                      <h3 className="text-[32px] font-headline-md mb-4 leading-tight group-hover:text-on-tertiary-container transition-colors">
+                      <h3 className="text-[24px] md:text-[32px] font-headline-md mb-4 leading-tight group-hover:text-on-tertiary-container transition-colors">
                         SECR Telecom Digital Transformation Platform
                       </h3>
                       <p className="text-body-md text-on-surface-variant max-w-xl">
@@ -398,28 +398,28 @@ export default function Home() {
           <h2 className="text-display-lg font-display-lg mb-20 text-center max-w-3xl mx-auto">
             Creating measurable business outcomes.
           </h2>
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-8">
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">account_balance</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">Government Projects</span>
             </div>
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">corporate_fare</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">Enterprise Platforms</span>
             </div>
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">groups</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">Cross-functional Collaboration</span>
             </div>
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">memory</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">AI-powered Workflows</span>
             </div>
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">transform</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">Business Process Digitization</span>
             </div>
-            <div className="group relative overflow-hidden border border-outline/20 p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[160px]">
+            <div className="group relative overflow-hidden border border-outline/20 p-6 md:p-8 flex items-center justify-center text-center hover:bg-on-tertiary-container hover:border-on-tertiary-container hover:-translate-y-1 transition-all cursor-pointer min-h-[120px] md:min-h-[160px]">
               <span className="material-symbols-outlined absolute -bottom-6 -right-4 text-[120px] text-white opacity-0 group-hover:opacity-30 transition-all duration-500 pointer-events-none group-hover:rotate-[-10deg]">handshake</span>
               <span className="relative z-10 text-headline-sm font-headline-sm">Stakeholder Alignment</span>
             </div>
@@ -470,30 +470,30 @@ export default function Home() {
       {/* Industries Marquee/Strip */}
       <section className="px-margin-page py-16 border-y border-outline-variant/30 bg-surface-container-low">
         <div className="max-w-container-max mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Government</span>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Government</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Railways</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Railways</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Healthcare</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Healthcare</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Energy</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Energy</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Enterprise SaaS</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Enterprise SaaS</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">AI Products</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">AI Products</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Telecom</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Telecom</span>
             </div>
-            <div className="border border-outline-variant/60 rounded-xl p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
-              <span className="text-headline-sm font-bold tracking-tighter uppercase">Infrastructure</span>
+            <div className="border border-outline-variant/60 rounded-xl p-4 md:p-6 flex items-center justify-center text-center hover:border-on-tertiary-container hover:text-on-tertiary-container transition-all duration-300 cursor-pointer bg-surface/30 hover:bg-surface">
+              <span className="text-[14px] sm:text-[18px] md:text-headline-sm font-bold tracking-tighter uppercase">Infrastructure</span>
             </div>
           </div>
         </div>
